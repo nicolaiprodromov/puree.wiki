@@ -1,0 +1,1 @@
+Puree is under active development. APIs may change between versions. **Special thanks to the open-source community and the developers behind the projects that make puree possible.**
